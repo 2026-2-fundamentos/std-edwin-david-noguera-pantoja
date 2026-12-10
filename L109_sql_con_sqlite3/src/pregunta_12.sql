@@ -25,3 +25,7 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Obtenemos el valor máximo y mínimo de c12 agrupado por cada clave K0 en tbl1
+SELECT K0, MAX(c12), MIN(c12)
+FROM tbl1
+GROUP BY K0;

@@ -25,3 +25,8 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Extraemos el año de c14 y calculamos el promedio de c12 por cada año
+-- Extraemos el año de c23 y calculamos el promedio de c21 agrupado por año en tbl2
+SELECT strftime('%Y', c23) AS year, AVG(c21)
+FROM tbl2
+GROUP BY year;

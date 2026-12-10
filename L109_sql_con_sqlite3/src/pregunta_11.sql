@@ -22,3 +22,8 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Extraemos el año 2018 desde c14 y contamos cuántos registros tiene en tbl1
+SELECT strftime('%Y', c14) AS year, COUNT(*)
+FROM tbl1
+WHERE strftime('%Y', c14) = '2018'
+GROUP BY year;

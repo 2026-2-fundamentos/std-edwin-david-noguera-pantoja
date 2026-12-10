@@ -24,3 +24,7 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Extraemos K0 y c16 de tbl1 cuando la letra inicial de c16 coincide con K0
+SELECT K0, c16
+FROM tbl1
+WHERE substr(c16, 1, 1) = K0;

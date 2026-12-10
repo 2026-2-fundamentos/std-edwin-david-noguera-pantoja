@@ -25,3 +25,7 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Extraemos los registros de tbl0 donde el valor de c02 es mayor o igual a 300
+SELECT *
+FROM tbl0
+WHERE c02 >= 300;

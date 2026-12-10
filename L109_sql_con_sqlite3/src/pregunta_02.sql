@@ -21,3 +21,6 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Contamos la cantidad total de registros almacenados en tbl1
+SELECT COUNT(*)
+FROM tbl1;

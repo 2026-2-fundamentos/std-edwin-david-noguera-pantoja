@@ -26,3 +26,8 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Calculamos el promedio de c12 por cada K0 considerando solo filas con c13 mayor a 400
+SELECT K0, AVG(c12)
+FROM tbl1
+WHERE c13 > 400
+GROUP BY K0;

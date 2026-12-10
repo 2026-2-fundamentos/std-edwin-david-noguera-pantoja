@@ -21,7 +21,7 @@ TABLES = {
 
 def normalize(value):
     try:
-        return float(value)
+        return round(float(value), 4)
     except (TypeError, ValueError):
         return value
 

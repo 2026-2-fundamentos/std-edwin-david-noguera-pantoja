@@ -26,3 +26,8 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Obtenemos los 5 registros más antiguos de tbl1 ordenados por la fecha c14
+SELECT *
+FROM tbl1
+ORDER BY c14 ASC
+LIMIT 5;

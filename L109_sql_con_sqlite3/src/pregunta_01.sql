@@ -21,3 +21,6 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Calculamos la suma total de los valores de la columna c12 en tbl1
+SELECT SUM(c12)
+FROM tbl1;

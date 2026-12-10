@@ -27,3 +27,10 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Obtenemos los registros de tbl1 excluyendo K0 'A' y 'B', ordenados cronológicamente por c14
+-- Extraemos los registros de tbl1 excluyendo K0 ('A', 'B') y c13 (200, 900), ordenados por c14
+SELECT *
+FROM tbl1
+WHERE K0 NOT IN ('A', 'B')
+  AND c13 NOT IN (200, 900)
+ORDER BY c14 ASC;

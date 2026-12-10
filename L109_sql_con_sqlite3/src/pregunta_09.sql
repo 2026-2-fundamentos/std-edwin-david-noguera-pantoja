@@ -21,3 +21,8 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Filtramos los registros de tbl2 cuyo código c25 contiene un guion
+-- Extraemos el registro de tbl2 que tiene el valor mínimo en la columna c21
+SELECT *
+FROM tbl2
+WHERE c21 = (SELECT MIN(c21) FROM tbl2);

@@ -27,3 +27,9 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Extraemos todos los registros de tbl1 pertenecientes a la categoría 'A' en K0
+-- Extraemos los registros de tbl1 con K0 igual a 'A' ordenados cronológicamente por c14
+SELECT *
+FROM tbl1
+WHERE K0 = 'A'
+ORDER BY c14 ASC;

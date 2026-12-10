@@ -27,3 +27,10 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+-- Unimos tbl1 y tbl2 mediante la clave K1 para calcular el promedio de c21 por cada K0
+-- Unimos tbl1 y tbl2 por la clave K1 y calculamos el promedio de c21 por cada K0 cuando c13 > 400
+SELECT tbl1.K0, AVG(tbl2.c21)
+FROM tbl1
+INNER JOIN tbl2 ON tbl1.K1 = tbl2.K1
+WHERE tbl1.c13 > 400
+GROUP BY tbl1.K0;
